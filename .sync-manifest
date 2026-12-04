@@ -1,4 +1,4 @@
-# Files mirrored from the private Faka-iAction/api-symfony repository at d1c4c9e
+# Files mirrored from the private Faka-iAction/api-symfony repository at 0e099bf
 # by tools/sync-public. Every listed file is replaced on the next sync; files not listed
 # belong to this public repository and are never touched by the mirror.
 .editorconfig
@@ -302,6 +302,7 @@ src/Controller/Web/SeoController.php
 src/Controller/Web/SettlementPageController.php
 src/Controller/Web/SignInController.php
 src/Controller/Web/SignedInController.php
+src/Controller/Web/SiteController.php
 src/Controller/Web/StatusController.php
 src/Controller/Web/SupportController.php
 src/Controller/Web/WebController.php
@@ -518,6 +519,7 @@ src/Twig/DesktopExtension.php
 src/Twig/PaymentWebExtension.php
 src/Twig/WebExtension.php
 src/Web/ActionPresentation.php
+src/Web/Audiences.php
 src/Web/ConsumerNavigation.php
 src/Web/CreatorActionForm.php
 src/Web/DeviceClass.php
@@ -526,4 +528,5 @@ src/Web/HttpsOnly.php
 src/Web/MemberNavigation.php
 src/Web/PublicUrls.php
 src/Web/ReturnPath.php
+src/Web/SiteCookies.php
 src/Web/WebCsrf.php

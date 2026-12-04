@@ -28,6 +28,8 @@ framework:
             - web_report
             # App\Controller\Web\SupportController::CSRF_TOKEN_ID: a guest's support forms
             - web_support
+            # App\Controller\Web\SiteController::COOKIES_CSRF_TOKEN_ID: the cookie notice's Accept
+            - web_cookies
 
     #esi: true
     #fragments: true

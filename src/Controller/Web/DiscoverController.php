@@ -17,6 +17,7 @@ use App\Security\WebMember;
 use App\Web\ConsumerNavigation;
 use App\Web\DeviceClass;
 use App\Web\PublicUrls;
+use App\Web\SiteCookies;
 use Symfony\Component\HttpFoundation\RedirectResponse;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\Response;

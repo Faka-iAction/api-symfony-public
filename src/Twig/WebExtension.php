@@ -9,6 +9,7 @@ use App\Block\Action\CreatorActionView;
 use App\Entity\ActionMessage;
 use App\Entity\ParticipantAction;
 use App\Web\ActionPresentation;
+use App\Web\Audiences;
 use Twig\Extension\AbstractExtension;
 use Twig\TwigFilter;
 use Twig\TwigFunction;
@@ -34,6 +35,16 @@ final class WebExtension extends AbstractExtension
     }
 
     public static function datetime(?\DateTimeImmutable $instant): string
+    {
+        throw new \LogicException('Not published: the implementation is private.');
+    }
+
+    /**
+     * Every page title has one form: "What the page is · FAKA iAction". A title written with
+     * the brand first ("FAKA iAction: ..."), or "... on FAKA iAction", is brought to that form.
+     * The text keeps its case: it can start with a creator's name.
+     */
+    public static function pageTitle(?string $title): string
     {
         throw new \LogicException('Not published: the implementation is private.');
     }
